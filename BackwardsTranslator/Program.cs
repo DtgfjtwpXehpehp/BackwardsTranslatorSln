@@ -2,26 +2,31 @@
 {
     internal class Program
     {
-
-
-        
-        static void Main(string[] args)
+       static string reversed(string input)
         {
-            Console.WriteLine("Enter a string to reverse: ");
 
-            string input = Console.ReadLine();
 
             string reversedString = "";
 
-            for (int i = input.Length - 1; i >= 0; i--) {
+            for (int i = input.Length - 1; i >= 0; i--)
+            {
 
                 reversedString += input[i];
 
             }
-                Console.WriteLine($"The reversed string of '{input}' is '{reversedString}'. ");
+            return reversedString;
+        }
 
 
-            
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Type a string to be reversed: ");
+
+            string input =  Console.ReadLine();
+
+           
+            Console.WriteLine($"The revesed string for '{input}' is '{reversed(input)}'");
+
         }
     }
 }
